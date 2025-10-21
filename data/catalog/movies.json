@@ -1,0 +1,168 @@
+[
+  {
+    "id": "midnight-sky",
+    "title": "Midnight Sky",
+    "synopsis": "Un scientifique solitaire tente d'empêcher un équipage spatial de revenir sur une Terre ravagée.",
+    "year": 2020,
+    "duration": 118,
+    "genres": ["Science-fiction", "Drame"],
+    "tags": ["post-apocalyptique", "espace"],
+    "poster": "/images/midnight-sky-poster.jpg",
+    "backdrop": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80",
+    "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "streamUrl": "https://storage.googleapis.com/shaka-demo-assets/angel-one-hls/hls.m3u8",
+    "streamType": "hls",
+    "subtitles": [
+      {
+        "lang": "fr",
+        "label": "Français",
+        "url": "https://bitdash-a.akamaihd.net/content/sintel/subtitles/subtitles_fr.vtt"
+      },
+      {
+        "lang": "en",
+        "label": "English",
+        "url": "https://bitdash-a.akamaihd.net/content/sintel/subtitles/subtitles_en.vtt"
+      }
+    ],
+    "rating": "13+",
+    "published": true,
+    "featured": true
+  },
+  {
+    "id": "lost-cities",
+    "title": "Lost Cities",
+    "synopsis": "Une exploratrice suit les traces d'une civilisation disparue pour découvrir un secret millénaire.",
+    "year": 2019,
+    "duration": 102,
+    "genres": ["Aventure", "Mystère"],
+    "tags": ["exploration", "civilisations"],
+    "poster": "/images/lost-cities-poster.jpg",
+    "backdrop": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1600&q=80",
+    "streamUrl": "https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8",
+    "streamType": "hls",
+    "subtitles": [
+      {
+        "lang": "fr",
+        "label": "Français",
+        "url": "https://bitdash-a.akamaihd.net/content/sintel/subtitles/subtitles_fr.vtt"
+      }
+    ],
+    "rating": "10+",
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "pulse",
+    "title": "Pulse",
+    "synopsis": "Un hacker légendaire doit déjouer une attaque cybernétique qui menace le réseau électrique mondial.",
+    "year": 2021,
+    "duration": 108,
+    "genres": ["Thriller", "Action"],
+    "tags": ["technologie", "course contre la montre"],
+    "poster": "/images/pulse-poster.jpg",
+    "backdrop": "https://images.unsplash.com/photo-1525182008055-f88b95ff7980?auto=format&fit=crop&w=1600&q=80",
+    "streamUrl": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+    "streamType": "hls",
+    "subtitles": [
+      {
+        "lang": "en",
+        "label": "English",
+        "url": "https://bitdash-a.akamaihd.net/content/sintel/subtitles/subtitles_en.vtt"
+      }
+    ],
+    "rating": "16+",
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "northern-lights",
+    "title": "Northern Lights",
+    "synopsis": "Une scientifique se lance dans une expédition pour comprendre un phénomène lumineux inexpliqué.",
+    "year": 2018,
+    "duration": 94,
+    "genres": ["Drame", "Science-fiction"],
+    "tags": ["arctique", "mystère"],
+    "poster": "/images/northern-lights-poster.jpg",
+    "backdrop": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1600&q=80",
+    "streamUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+    "streamType": "mp4",
+    "subtitles": [],
+    "rating": "10+",
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "the-last-watch",
+    "title": "The Last Watch",
+    "synopsis": "Des sentinelles immortelles protègent la frontière entre le monde réel et le royaume des rêves.",
+    "year": 2022,
+    "duration": 125,
+    "genres": ["Fantasy", "Action"],
+    "tags": ["mythologie", "royaume"],
+    "poster": "/images/the-last-watch-poster.jpg",
+    "backdrop": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=80",
+    "streamUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+    "streamType": "mp4",
+    "subtitles": [
+      {
+        "lang": "es",
+        "label": "Español",
+        "url": "https://bitdash-a.akamaihd.net/content/sintel/subtitles/subtitles_es.vtt"
+      }
+    ],
+    "rating": "13+",
+    "published": true,
+    "featured": true
+  },
+  {
+    "id": "city-rush",
+    "title": "City Rush",
+    "synopsis": "Une pilote urbaine devient coursière clandestine pour rembourser une dette dangereuse.",
+    "year": 2021,
+    "duration": 99,
+    "genres": ["Action", "Polar"],
+    "tags": ["course", "suspense"],
+    "poster": "/images/city-rush-poster.jpg",
+    "backdrop": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1600&q=80",
+    "streamUrl": "https://test-streams.mux.dev/pts_shift/master.m3u8",
+    "streamType": "hls",
+    "subtitles": [],
+    "rating": "16+",
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "echoes",
+    "title": "Echoes",
+    "synopsis": "Une journaliste sonore découvre un complot en décryptant des vibrations mystérieuses.",
+    "year": 2020,
+    "duration": 88,
+    "genres": ["Mystère", "Thriller"],
+    "tags": ["audio", "enigme"],
+    "poster": "/images/echoes-poster.jpg",
+    "backdrop": "https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=1600&q=80",
+    "streamUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "streamType": "mp4",
+    "subtitles": [],
+    "rating": "13+",
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "sunrise-kite",
+    "title": "Sunrise Kite",
+    "synopsis": "Des adolescents d'un quartier populaire créent une compétition de cerfs-volants qui unit leur communauté.",
+    "year": 2017,
+    "duration": 95,
+    "genres": ["Familial", "Drame"],
+    "tags": ["communauté", "espoir"],
+    "poster": "/images/sunrise-kite-poster.jpg",
+    "backdrop": "https://images.unsplash.com/photo-1521335629791-ce4aec67dd47?auto=format&fit=crop&w=1600&q=80",
+    "streamUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+    "streamType": "mp4",
+    "subtitles": [],
+    "rating": "TP",
+    "published": true,
+    "featured": false
+  }
+]

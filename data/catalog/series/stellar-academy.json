@@ -1,0 +1,86 @@
+{
+  "id": "stellar-academy",
+  "title": "Stellar Academy",
+  "synopsis": "Une promotion de cadets spatiaux découvre un complot intergalactique alors qu'elle s'entraîne pour devenir l'élite de la flotte.",
+  "year": 2023,
+  "genres": ["Science-fiction", "Animation"],
+  "tags": ["space opera", "amitié"],
+  "poster": "/images/stellar-academy-poster.jpg",
+  "backdrop": "https://images.unsplash.com/photo-1451188502541-13943edb6acb?auto=format&fit=crop&w=1600&q=80",
+  "rating": "10+",
+  "published": true,
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Saison 1",
+      "episodes": [
+        {
+          "id": "stellar-academy-s1e1",
+          "episodeNumber": 1,
+          "title": "Les nouveaux cadets",
+          "synopsis": "Les aspirants découvrent l'académie orbitale et leurs rivaux.",
+          "duration": 44,
+          "streamUrl": "https://storage.googleapis.com/shaka-demo-assets/angel-one-hls/hls.m3u8",
+          "streamType": "hls",
+          "subtitles": [
+            {
+              "lang": "fr",
+              "label": "Français",
+              "url": "https://bitdash-a.akamaihd.net/content/sintel/subtitles/subtitles_fr.vtt"
+            }
+          ]
+        },
+        {
+          "id": "stellar-academy-s1e2",
+          "episodeNumber": 2,
+          "title": "Gravité zéro",
+          "synopsis": "Un exercice en gravité zéro tourne mal.",
+          "duration": 43,
+          "streamUrl": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+          "streamType": "hls",
+          "subtitles": []
+        },
+        {
+          "id": "stellar-academy-s1e3",
+          "episodeNumber": 3,
+          "title": "Signal fantôme",
+          "synopsis": "L'équipe capte un signal mystérieux en provenance d'une zone interdite.",
+          "duration": 45,
+          "streamUrl": "https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8",
+          "streamType": "hls",
+          "subtitles": []
+        },
+        {
+          "id": "stellar-academy-s1e4",
+          "episodeNumber": 4,
+          "title": "Pirates orbitaux",
+          "synopsis": "Un groupe de pirates teste les défenses de l'académie.",
+          "duration": 44,
+          "streamUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+          "streamType": "mp4",
+          "subtitles": []
+        },
+        {
+          "id": "stellar-academy-s1e5",
+          "episodeNumber": 5,
+          "title": "Trahison",
+          "synopsis": "Un mentor cache un secret qui pourrait diviser la promotion.",
+          "duration": 46,
+          "streamUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+          "streamType": "mp4",
+          "subtitles": []
+        },
+        {
+          "id": "stellar-academy-s1e6",
+          "episodeNumber": 6,
+          "title": "Au-delà de la frontière",
+          "synopsis": "Les cadets doivent unir leurs forces pour sauver la station.",
+          "duration": 48,
+          "streamUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+          "streamType": "mp4",
+          "subtitles": []
+        }
+      ]
+    }
+  ]
+}
