@@ -1,0 +1,23 @@
+{
+  "name": "streamingv2",
+  "version": "1.0.0",
+  "description": "File-based streaming platform with React frontend and Express backend",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "seed": "node scripts/seed.js",
+    "lint:catalog": "node scripts/lintCatalog.js",
+    "backup:data": "node scripts/backupData.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "nanoid": "^4.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

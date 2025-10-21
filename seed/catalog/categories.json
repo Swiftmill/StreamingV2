@@ -1,0 +1,48 @@
+[
+  {
+    "id": "hero",
+    "title": "Mise en avant",
+    "type": "hero",
+    "published": true,
+    "featured": {
+      "kind": "movie",
+      "ref": "midnight-sky"
+    }
+  },
+  {
+    "id": "trending",
+    "title": "Tendances",
+    "type": "carousel",
+    "published": true,
+    "items": [
+      "movie:midnight-sky",
+      "movie:pulse",
+      "movie:city-rush",
+      "series:frontier-echoes",
+      "series:stellar-academy"
+    ]
+  },
+  {
+    "id": "new-this-week",
+    "title": "Nouveautés",
+    "type": "carousel",
+    "published": true,
+    "items": [
+      "movie:the-last-watch",
+      "movie:lost-cities",
+      "series:stellar-academy",
+      "movie:echoes",
+      "movie:northern-lights"
+    ]
+  },
+  {
+    "id": "animation",
+    "title": "Animation et Anime",
+    "type": "carousel",
+    "published": true,
+    "items": [
+      "series:stellar-academy",
+      "movie:sunrise-kite"
+    ]
+  }
+]
